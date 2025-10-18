@@ -3,7 +3,7 @@ import face_recognition
 import numpy as np
 import database 
 
-FRAMES_PARA_PROCESSAR = 10
+FRAMES_PARA_PROCESSAR = 5
 
 def run_recognition():
     print("Carregando rostos conhecidos do banco de dados...")
